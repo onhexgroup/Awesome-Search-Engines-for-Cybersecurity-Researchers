@@ -27,6 +27,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://twtdata.com/twitter-trends/ | See what was trending on X (Twitter) in a given country or city on a past date. Free daily archive back to 2023, no login. | NO |
 | https://chatgpt.com/g/g-CJcEkxOw8-geo-guesser | A visual analysis expert (ChatGPT) who guesses image locations.| NO |
 | https://pimeyes.com | Upload photo and find out where images are published | NO |
+| https://face2social.com | Face search limited to public social media profile pictures (Instagram, Facebook, TikTok, X); does not crawl the open web. Free preview without sign-up, US only | NO |
 | https://whatsmyname.app/ | It takes a username and searches for that username on 633 sites and social media. | NO |
 | https://public.openmeasures.io | Allows you to search for trends across different platforms. | NO |
 | https://app.shadowmap.org/ | Allows you to view and simulate shadows created by buildings anywhere in the world. (Location of photos and videos) | NO |
@@ -77,6 +78,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://lyzem.com/ | Telegram Search Engine | YES |
 | https://tgstat.ru/en/ | Telegram Search Engine | YES |
 | https://tgscope.io/ | Telegram Search Engine | NO  |
+| https://telemoon.app/ | Telegram Search Engine | NO  |
 | https://findadiscord.com/ | Discord Search Engine | NO  |
 | https://discordservers.com/ | Discord Search Engine | YES |
 | https://osintframework.com/ | OSINT Every Things | NO  |
@@ -96,6 +98,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://awseye.com/ | Shodan for AWS | YES |
 | https://securitygate.org | Research Center and Vulnerability Laboratory | YES |
 | https://www.hudsonrock.com/threat-intelligence-cybercrime-tools | Free Infostealer intelligence toolset | YES |
+| https://investigation.darkradar.com/investigate | Infostealer leak search for domains, emails and usernames | YES |
 | https://github.com/Xquik-dev/x-twitter-scraper | Independent X (Twitter) data API for search, follower export, monitors, and MCP | Yes |
 | https://cvetodo.com/ | Search and track CVEs with AI-generated vulnerability analysis, remediation priority scoring, SBOM/inventory matching, and real-time alerts | YES |
 | https://pureip.app | IP purity and risk score, reverse DNS, WHOIS/RDAP, IPv6 lookup, blacklist status, and per-provider AI service availability (which IP ranges work with ChatGPT / Claude / Gemini). | NO |
@@ -103,8 +106,10 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://ichi.global | Internet Cyber Health Index: a free, source-transparent daily barometer aggregating signals from 20+ named public sources (CISA KEV, Shodan, Censys, NVD/CVE feeds, abuse.ch, and others) into a composite cyber-health score. | NO |
 | https://igdatahub.com/ | Instagram creator data: keyword search across bios and post captions (the free preview shows follower and engagement figures; handles and contact details need a plan) and free report pages that chart dated follower counts. | NO |
 | https://tkmetrics.com/ | TikTok creator data: free profile stats reports (engagement rate, average plays per video, posting patterns, top videos and hashtags) and a money calculator that estimates Creator Rewards and brand-deal ranges for accounts in its database; the influencer finder and its contact data need a plan. | NO |
+| https://karma.domains/ | Search engine for expired, expiring and auction domains: 13M+ domains from 40 auction sources, 400,000+ new per day, 90+ filters (WHOIS/RDAP dates, backlinks, Wayback archive history). Useful for tracking dropped and re-registered domains. | Yes |
 | https://scanmalware.com/ | Free URL scanner that analyses links in isolated environments and checks what they load against YARA, antivirus and IDS rules, threat feeds and AI, with every public scan searchable by domain, IP, ASN, JARM or favicon hash | YES |
 | https://useopsis.com/ | Reverse email lookup: finds the accounts linked to an email address, username or domain across 1000+ source modules. Freemium (3 free searches a month). REST API on the Pro plan. | YES |
 | https://tgden.com/ | Search engine and catalog of open Telegram content: 1.7M+ public channels, 250K+ group chats and 228K+ bots (RU/EN); free keyless REST API and a remote MCP server | YES |
 | https://whatoblock.com/ | Honeypot-based threat intelligence: search IPs seen by HoneyBot sensors and classified as scanners, botnet C2, abusive proxies, Tor exits and DDoS sources, with firewall-ready blocklists (free account available). | NO |
 | https://vibe-checker.appwrite.network/ | Free passive 6-phase web app security scanner (116 checks): inspects client JS bundles across 52 secret patterns, 10 Mozilla Observatory security headers, CSP directives, 28 SPA-filtered exposed paths, and read-only Supabase/Firebase config without account or exploit payloads; companion MIT checklist at zColdWater/vibe-security-checklist. | NO |
+| https://myipscan.net/tools/domain-intelligence-report/ | Free domain report from public DNS, RDAP registration data, IP/ASN owner, reverse DNS, CAA, DNSSEC and TXT records, with provider hints; no account needed. | NO |
