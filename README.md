@@ -27,6 +27,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://twtdata.com/twitter-trends/ | See what was trending on X (Twitter) in a given country or city on a past date. Free daily archive back to 2023, no login. | NO |
 | https://chatgpt.com/g/g-CJcEkxOw8-geo-guesser | A visual analysis expert (ChatGPT) who guesses image locations.| NO |
 | https://pimeyes.com | Upload photo and find out where images are published | NO |
+| https://face2social.com | Face search limited to public social media profile pictures (Instagram, Facebook, TikTok, X); does not crawl the open web. Free preview without sign-up, US only | NO |
 | https://whatsmyname.app/ | It takes a username and searches for that username on 633 sites and social media. | NO |
 | https://public.openmeasures.io | Allows you to search for trends across different platforms. | NO |
 | https://app.shadowmap.org/ | Allows you to view and simulate shadows created by buildings anywhere in the world. (Location of photos and videos) | NO |
