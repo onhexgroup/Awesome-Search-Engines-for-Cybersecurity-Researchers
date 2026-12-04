@@ -57,6 +57,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://github.com/binaryedge | Scans the internet for threat intelligence | YES |
 | https://vulners.com/ | Search vulnerabilities in a large database | YES |
 | https://labs.jamessawyer.co.uk/cves/ | Search GitHub proof-of-concept repositories by CVE identifier | NO |
+| https://alexandria.firecrawl.dev/benchmarks/security?utm_source=awesome-search-engines-for-cybersecurity-researchers&utm_medium=integration | Firecrawl Alexandria: look up vulnerability data from CVE.org, NVD, OSV, CISA KEV and more with one Firecrawl API key, over API, MCP or CLI, pay per call in credits | YES |
 | https://dnsdumpster.com/ | Search for DNS records quickly | YES |
 | https://searchcode.com/ | Search 75 billion lines of code from 40 million projects | YES |
 | https://hunter.io/ | Search for email addresses belonging to a website | YES |
