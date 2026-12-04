@@ -12,6 +12,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://magnify.modat.io/ | Modat Magnify gives you access to the largest internet device DNA dataset available. | Yes |
 | https://subdomainradar.io/ | Discover hidden subdomains, retrieve IP/DNS data, verify URLs, scan ports, capture screenshots, and scan for vulnerabilities—all in one powerful platform. | Yes |
 | https://domscan.net/tools/security | Search domain intelligence across DNS, WHOIS/RDAP, TLS, subdomains, reputation, redirects, technology, and typosquatting. | Yes |
+| https://pendingdelete.net/ | Search domains in redemption and pending delete with registry-confirmed drop times, WHOIS/RDAP lookups and free daily drop lists (CSV/TXT/JSON). | NO |
 | https://leakradar.io | Search over 6 billion plain text credentials harvested by malware and get alerted before attackers act. | Yes |
 | https://meawfy.com/ | Search and discover files from Mega.nz with our intelligent crawler technology. Access over 9 million indexed files instantly. | NO |
 | https://www.eyedex.org/ | Search in 2.3 PB of 18,731,438 files among 5,171,742 directories on 114 servers | NO |
@@ -26,6 +27,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://twtdata.com/twitter-trends/ | See what was trending on X (Twitter) in a given country or city on a past date. Free daily archive back to 2023, no login. | NO |
 | https://chatgpt.com/g/g-CJcEkxOw8-geo-guesser | A visual analysis expert (ChatGPT) who guesses image locations.| NO |
 | https://pimeyes.com | Upload photo and find out where images are published | NO |
+| https://face2social.com | Face search limited to public social media profile pictures (Instagram, Facebook, TikTok, X); does not crawl the open web. Free preview without sign-up, US only | NO |
 | https://whatsmyname.app/ | It takes a username and searches for that username on 633 sites and social media. | NO |
 | https://public.openmeasures.io | Allows you to search for trends across different platforms. | NO |
 | https://app.shadowmap.org/ | Allows you to view and simulate shadows created by buildings anywhere in the world. (Location of photos and videos) | NO |
@@ -34,11 +36,14 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://dash.pugrecon.celes.in/ | Query some subdomains! All subdomains are resolved and validated. | NO |
 | https://scamminder.com/ | Navigate Safely: Your Beacon in the Digital Fog. | NO |
 | https://www.dehashed.com/ | View leaked credentials | YES |
+| https://github.com/RanaKhan77/Exposure-Check-OSINT | Self-hosted breach & exposure search engine — check if an email, username, phone or password is leaked across 22 keyless sources (breach corpora, infostealer logs, COMB 11B+ credentials, HIBP k-anonymity, 150-platform username grid). Docker one-command install, Apache-2.0. | NO |
 | https://www.exploit-db.com/ | Archive of various exploits | YES |
 | https://pulsedive.com/ | Search for threat intelligence | YES |
 | https://otx.alienvault.com/ | Extensive threat intelligence feed | YES |
 | https://securitytrails.com/ | Extensive DNS data | YES |
+| https://profundis.io/ | Search domains, DNS records, WHOIS and TLS certificates, and discover related infrastructure. | YES |
 | https://cl0q.com/ | Open search engine for domain research & OSINT — 44.1M domains indexed, free API tier. | Yes |
+| https://netapi.com/ | Domain search across 1,500+ TLDs: newly registered domains by keyword, domain and reverse IP lookup, compromised domain/IP checks and a free Top 1M list. | YES |
 | https://www.zoomeye.org/ | Gather information about targets | YES |
 | https://buckets.grayhatwarfare.com/ | Search public S3 buckets | YES |
 | https://grep.app/ | Search across a half million git repos | NO  |
@@ -49,7 +54,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://fullhunt.io/ | Search and discovery attack surfaces | YES |
 | https://www.onyphe.io/ | Collects cyber-threat intelligence data | YES |
 | https://www.shodan.io/ | Search for devices connected to the internet | YES |
-| https://www.binaryedge.io/ | Scans the internet for threat intelligence | YES |
+| https://github.com/binaryedge | Scans the internet for threat intelligence | YES |
 | https://vulners.com/ | Search vulnerabilities in a large database | YES |
 | https://labs.jamessawyer.co.uk/cves/ | Search GitHub proof-of-concept repositories by CVE identifier | NO |
 | https://dnsdumpster.com/ | Search for DNS records quickly | YES |
@@ -73,6 +78,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://lyzem.com/ | Telegram Search Engine | YES |
 | https://tgstat.ru/en/ | Telegram Search Engine | YES |
 | https://tgscope.io/ | Telegram Search Engine | NO  |
+| https://telemoon.app/ | Telegram Search Engine | NO  |
 | https://findadiscord.com/ | Discord Search Engine | NO  |
 | https://discordservers.com/ | Discord Search Engine | YES |
 | https://osintframework.com/ | OSINT Every Things | NO  |
@@ -92,6 +98,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://awseye.com/ | Shodan for AWS | YES |
 | https://securitygate.org | Research Center and Vulnerability Laboratory | YES |
 | https://www.hudsonrock.com/threat-intelligence-cybercrime-tools | Free Infostealer intelligence toolset | YES |
+| https://investigation.darkradar.com/investigate | Infostealer leak search for domains, emails and usernames | YES |
 | https://github.com/Xquik-dev/x-twitter-scraper | Independent X (Twitter) data API for search, follower export, monitors, and MCP | Yes |
 | https://cvetodo.com/ | Search and track CVEs with AI-generated vulnerability analysis, remediation priority scoring, SBOM/inventory matching, and real-time alerts | YES |
 | https://pureip.app | IP purity and risk score, reverse DNS, WHOIS/RDAP, IPv6 lookup, blacklist status, and per-provider AI service availability (which IP ranges work with ChatGPT / Claude / Gemini). | NO |
@@ -100,3 +107,8 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://igdatahub.com/ | Instagram creator data: keyword search across bios and post captions (the free preview shows follower and engagement figures; handles and contact details need a plan) and free report pages that chart dated follower counts. | NO |
 | https://tkmetrics.com/ | TikTok creator data: free profile stats reports (engagement rate, average plays per video, posting patterns, top videos and hashtags) and a money calculator that estimates Creator Rewards and brand-deal ranges for accounts in its database; the influencer finder and its contact data need a plan. | NO |
 | https://karma.domains/ | Search engine for expired, expiring and auction domains: 13M+ domains from 40 auction sources, 400,000+ new per day, 90+ filters (WHOIS/RDAP dates, backlinks, Wayback archive history). Useful for tracking dropped and re-registered domains. | Yes |
+| https://scanmalware.com/ | Free URL scanner that analyses links in isolated environments and checks what they load against YARA, antivirus and IDS rules, threat feeds and AI, with every public scan searchable by domain, IP, ASN, JARM or favicon hash | YES |
+| https://useopsis.com/ | Reverse email lookup: finds the accounts linked to an email address, username or domain across 1000+ source modules. Freemium (3 free searches a month). REST API on the Pro plan. | YES |
+| https://tgden.com/ | Search engine and catalog of open Telegram content: 1.7M+ public channels, 250K+ group chats and 228K+ bots (RU/EN); free keyless REST API and a remote MCP server | YES |
+| https://whatoblock.com/ | Honeypot-based threat intelligence: search IPs seen by HoneyBot sensors and classified as scanners, botnet C2, abusive proxies, Tor exits and DDoS sources, with firewall-ready blocklists (free account available). | NO |
+| https://myipscan.net/tools/domain-intelligence-report/ | Free domain report from public DNS, RDAP registration data, IP/ASN owner, reverse DNS, CAA, DNSSEC and TXT records, with provider hints; no account needed. | NO |
