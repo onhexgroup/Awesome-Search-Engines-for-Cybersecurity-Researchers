@@ -24,7 +24,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://openinframap.org | Allows searching for key infrastructure.| NO |
 | https://www.mapchecking.com | A tool for estimating the number of people who can gather in a particular location. | NO |
 | https://getdaytrends.com/ | It allows you to view trending tags on Twitter at any time and place. | NO |
-| https://twtdata.com/twitter-trends/ | See what was trending on X (Twitter) in a given country or city on a past date. Free daily archive back to 2023, no login. | NO |
+| https://twtdata.com/twitter-trends/ | See what was trending on X (Twitter) in a given country or city on a past date. Daily archive back to 2023: the past week free, older days with a Trend Archive subscription. | NO |
 | https://chatgpt.com/g/g-CJcEkxOw8-geo-guesser | A visual analysis expert (ChatGPT) who guesses image locations.| NO |
 | https://pimeyes.com | Upload photo and find out where images are published | NO |
 | https://face2social.com | Face search limited to public social media profile pictures (Instagram, Facebook, TikTok, X); does not crawl the open web. Free preview without sign-up, US only | NO |
@@ -107,6 +107,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://www.orcarouter.ai/incident-archive | Orca AI Incident Archive: search and filter real-world AI agent security events (incidents, vulnerabilities, research, policy) by type, severity and confirmed harm; open data on GitHub at Continuum-AI-Corp/Orca-AI-Incident-Archive | NO |
 | https://ichi.global | Internet Cyber Health Index: a free, source-transparent daily barometer aggregating signals from 20+ named public sources (CISA KEV, Shodan, Censys, NVD/CVE feeds, abuse.ch, and others) into a composite cyber-health score. | NO |
 | https://igdatahub.com/ | Instagram creator data: keyword search across bios and post captions (the free preview shows follower and engagement figures; handles and contact details need a plan) and free report pages that chart dated follower counts. | NO |
+| https://snapdatahub.com/ | Snapchat creator data: search public creators by niche and country (a free search shows 3 matches with handles and contact details hidden; full results need a plan) and a free daily list of the fastest-growing creators with handles and subscriber counts. | NO |
 | https://tkmetrics.com/ | TikTok creator data: free profile stats reports (engagement rate, average plays per video, posting patterns, top videos and hashtags) and a money calculator that estimates Creator Rewards and brand-deal ranges for accounts in its database; the influencer finder and its contact data need a plan. | NO |
 | https://karma.domains/ | Search engine for expired, expiring and auction domains: 13M+ domains from 40 auction sources, 400,000+ new per day, 90+ filters (WHOIS/RDAP dates, backlinks, Wayback archive history). Useful for tracking dropped and re-registered domains. | Yes |
 | https://scanmalware.com/ | Free URL scanner that analyses links in isolated environments and checks what they load against YARA, antivirus and IDS rules, threat feeds and AI, with every public scan searchable by domain, IP, ASN, JARM or favicon hash | YES |
