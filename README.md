@@ -24,11 +24,12 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://openinframap.org | Allows searching for key infrastructure.| NO |
 | https://www.mapchecking.com | A tool for estimating the number of people who can gather in a particular location. | NO |
 | https://getdaytrends.com/ | It allows you to view trending tags on Twitter at any time and place. | NO |
-| https://twtdata.com/twitter-trends/ | See what was trending on X (Twitter) in a given country or city on a past date. Free daily archive back to 2023, no login. | NO |
+| https://twtdata.com/twitter-trends/ | See what was trending on X (Twitter) in a given country or city on a past date. Daily archive back to 2023: the past week free, older days with a Trend Archive subscription. | NO |
 | https://chatgpt.com/g/g-CJcEkxOw8-geo-guesser | A visual analysis expert (ChatGPT) who guesses image locations.| NO |
 | https://pimeyes.com | Upload photo and find out where images are published | NO |
 | https://face2social.com | Face search limited to public social media profile pictures (Instagram, Facebook, TikTok, X); does not crawl the open web. Free preview without sign-up, US only | NO |
 | https://whatsmyname.app/ | It takes a username and searches for that username on 633 sites and social media. | NO |
+| https://usersearch.com/ | Username, email and phone searches with premium OSINT data from multiple providers in one platform. Limited username checks need no account; full access requires an account and premium data is paid. | YES |
 | https://public.openmeasures.io | Allows you to search for trends across different platforms. | NO |
 | https://app.shadowmap.org/ | Allows you to view and simulate shadows created by buildings anywhere in the world. (Location of photos and videos) | NO |
 | https://ctfsearch.hackmap.win/ | Find and explore CTF solutions and writeups | NO |
@@ -106,6 +107,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://www.orcarouter.ai/incident-archive | Orca AI Incident Archive: search and filter real-world AI agent security events (incidents, vulnerabilities, research, policy) by type, severity and confirmed harm; open data on GitHub at Continuum-AI-Corp/Orca-AI-Incident-Archive | NO |
 | https://ichi.global | Internet Cyber Health Index: a free, source-transparent daily barometer aggregating signals from 20+ named public sources (CISA KEV, Shodan, Censys, NVD/CVE feeds, abuse.ch, and others) into a composite cyber-health score. | NO |
 | https://igdatahub.com/ | Instagram creator data: keyword search across bios and post captions (the free preview shows follower and engagement figures; handles and contact details need a plan) and free report pages that chart dated follower counts. | NO |
+| https://snapdatahub.com/ | Snapchat creator data: search public creators by niche and country (a free search shows 3 matches with handles and contact details hidden; full results need a plan) and a free daily list of the fastest-growing creators with handles and subscriber counts. | NO |
 | https://tkmetrics.com/ | TikTok creator data: free profile stats reports (engagement rate, average plays per video, posting patterns, top videos and hashtags) and a money calculator that estimates Creator Rewards and brand-deal ranges for accounts in its database; the influencer finder and its contact data need a plan. | NO |
 | https://karma.domains/ | Search engine for expired, expiring and auction domains: 13M+ domains from 40 auction sources, 400,000+ new per day, 90+ filters (WHOIS/RDAP dates, backlinks, Wayback archive history). Useful for tracking dropped and re-registered domains. | Yes |
 | https://scanmalware.com/ | Free URL scanner that analyses links in isolated environments and checks what they load against YARA, antivirus and IDS rules, threat feeds and AI, with every public scan searchable by domain, IP, ASN, JARM or favicon hash | YES |
@@ -116,3 +118,5 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://myipscan.net/tools/domain-intelligence-report/ | Free domain report from public DNS, RDAP registration data, IP/ASN owner, reverse DNS, CAA, DNSSEC and TXT records, with provider hints; no account needed. | NO |
 | [SpecStream](https://specstream.ai/search-api) | Live web search, extraction, and 887M+ public register entity lookup API covering companies, domains, sanctions, and official records with source URLs. | Yes |
 | https://quorumproof.com/index-2026/ | Free public cybersecurity benchmark and open JSON dataset (`data.json`) covering 510 MSP/RMM/edge CISA KEVs, 18,340 regulatory breach filings, 90 SEC Form 8-K Item 1.05 disclosures, a 2,500-domain SMB DMARC audit, and 275 RFC 9116 security.txt probes. | NO |
+| https://whoisfreaks.com/tools | Domain and IP lookups: live, historical and reverse WHOIS, DNS records and DNS history, subdomains, SSL certificates, typosquatting, domain reputation and IP security checks. Some lookups work without an account; full results use account credits. | YES |
+| https://www.searchapi.io/docs/google | SearchApi: real-time Google, Bing, YouTube and Amazon results as JSON through one REST API, so Google dorks (site:, inurl:, filetype:, intitle:) can run from scripts; also a hosted MCP server at https://www.searchapi.io/mcp | YES |
