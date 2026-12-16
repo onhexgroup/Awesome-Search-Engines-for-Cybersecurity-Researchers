@@ -29,6 +29,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://pimeyes.com | Upload photo and find out where images are published | NO |
 | https://face2social.com | Face search limited to public social media profile pictures (Instagram, Facebook, TikTok, X); does not crawl the open web. Free preview without sign-up, US only | NO |
 | https://whatsmyname.app/ | It takes a username and searches for that username on 633 sites and social media. | NO |
+| https://usersearch.com/ | Username, email and phone searches with premium OSINT data from multiple providers in one platform. Limited username checks need no account; full access requires an account and premium data is paid. | YES |
 | https://public.openmeasures.io | Allows you to search for trends across different platforms. | NO |
 | https://app.shadowmap.org/ | Allows you to view and simulate shadows created by buildings anywhere in the world. (Location of photos and videos) | NO |
 | https://ctfsearch.hackmap.win/ | Find and explore CTF solutions and writeups | NO |
@@ -116,3 +117,4 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://myipscan.net/tools/domain-intelligence-report/ | Free domain report from public DNS, RDAP registration data, IP/ASN owner, reverse DNS, CAA, DNSSEC and TXT records, with provider hints; no account needed. | NO |
 | [SpecStream](https://specstream.ai/search-api) | Live web search, extraction, and 887M+ public register entity lookup API covering companies, domains, sanctions, and official records with source URLs. | Yes |
 | https://whoisfreaks.com/tools | Domain and IP lookups: live, historical and reverse WHOIS, DNS records and DNS history, subdomains, SSL certificates, typosquatting, domain reputation and IP security checks. Some lookups work without an account; full results use account credits. | YES |
+| https://www.searchapi.io/docs/google | SearchApi: real-time Google, Bing, YouTube and Amazon results as JSON through one REST API, so Google dorks (site:, inurl:, filetype:, intitle:) can run from scripts; also a hosted MCP server at https://www.searchapi.io/mcp | YES |
