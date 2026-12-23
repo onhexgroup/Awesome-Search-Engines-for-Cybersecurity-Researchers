@@ -81,6 +81,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://tgstat.ru/en/ | Telegram Search Engine | YES |
 | https://tgscope.io/ | Telegram Search Engine | NO  |
 | https://telemoon.app/ | Telegram Search Engine | NO  |
+| https://scrapingrabbit.com/free-tools/telegram-channel-viewer | Public Telegram channel lookup without an account or the app: subscriber count, description and newest posts with views and links, CSV export. Free, no sign-up | YES |
 | https://findadiscord.com/ | Discord Search Engine | NO  |
 | https://discordservers.com/ | Discord Search Engine | YES |
 | https://osintframework.com/ | OSINT Every Things | NO  |
@@ -125,3 +126,4 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://deletedtweetsfinder.com/wayback-machine-twitter | Search archived and deleted public X (Twitter) posts across twitter.com, x.com, and mobile.twitter.com Wayback Machine captures with live status verification (Deleted / Unavailable / Live), 64-bit Snowflake UTC timestamp decoding, and PDF/CSV/JSON/ZIP evidence exports (free scan + unlocked @GoogleEarth sample; optional paid account unlocks). Companion MIT CLI at liuyan-wjy/x-snowflake-wayback-kit. | NO |
 | https://scanify.to/ | Free link, file and IP checker: follows the redirect chain, checks domain age, TLS certificate and brand look-alikes, and returns an allow, review or block verdict with reasons | YES |
 | https://nanexplorer.com/ | Block explorer for the Nano (XNO) cryptocurrency: search an account address (`nano_...`) or block hash to see its balance, full send/receive history and representative, e.g. to follow XNO paid to a scam or ransomware address; free, no account needed. | NO |
+| https://hackerme.ai/ | Free external website security scanner: checks a website from the outside in about 7 minutes and explains findings and fixes in plain language; free daily monitoring. | NO |
