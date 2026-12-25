@@ -127,3 +127,4 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://scanify.to/ | Free link, file and IP checker: follows the redirect chain, checks domain age, TLS certificate and brand look-alikes, and returns an allow, review or block verdict with reasons | YES |
 | https://nanexplorer.com/ | Block explorer for the Nano (XNO) cryptocurrency: search an account address (`nano_...`) or block hash to see its balance, full send/receive history and representative, e.g. to follow XNO paid to a scam or ransomware address; free, no account needed. | NO |
 | https://hackerme.ai/ | Free external website security scanner: checks a website from the outside in about 7 minutes and explains findings and fixes in plain language; free daily monitoring. | NO |
+| https://threatlandscape.io/ | Search threat reports and ransomware leak-site claims by threat actor, malware, CVE, MITRE ATT&CK technique, sector or indicator; every event links to its source report. Paid. | YES |
