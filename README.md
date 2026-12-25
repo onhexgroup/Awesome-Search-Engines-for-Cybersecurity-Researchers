@@ -129,4 +129,4 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://hackerme.ai/ | Free external website security scanner: checks a website from the outside in about 7 minutes and explains findings and fixes in plain language; free daily monitoring. | NO |
 | https://unduhku.com/ | Free browser-based tool to archive and save public TikTok videos (watermark-free MP4 or lossless muted MP4), MP3/M4A audio, and Photo Mode JPG/ZIP slides from standard or short links (`vt.tiktok.com`, `vm.tiktok.com`, `tiktok.com/t`) without an account. | NO |
 | https://threatlandscape.io/ | Search threat reports and ransomware leak-site claims by threat actor, malware, CVE, MITRE ATT&CK technique, sector or indicator; every event links to its source report. Paid. | YES |
-| https://domainkits.com/ | Search newly registered, expired and deleted domains, with WHOIS, DNS, reverse nameserver, subdomain and typosquat lookups. | YES |
+| https://domainkits.com/ | Newly registered domain search, reverse nameserver (NS) lookup and subdomain finder. Also WHOIS, DNS, expired domains and typosquats. | YES |
