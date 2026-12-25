@@ -4,6 +4,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 
 | Address | Description | API |
 | --- | --- | --- |
+| https://malvora.webamooz.com | public threat-intel feed on Persian-language Android malware & phishing: IOCs (domains/IPs/hashes/wallets, STIX), YARA & Suricata rules, Velora C2 protocol docs, lab tooling. By Webamooz. | NO |
 | https://flashpoint.io/ | Provides threat intelligence from dark web, illicit communities, and closed sources to help analyze adversary activity. | Yes |
 | https://spycloud.com/ | Collects and processes breach data to identify compromised accounts and prevent account takeover attacks. | Yes |
 | https://www.intel471.com/ | Delivers operational cyber threat intelligence on criminal ecosystems, malware activity, and adversary infrastructure. | Yes |
@@ -31,6 +32,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://whatsmyname.app/ | It takes a username and searches for that username on 633 sites and social media. | NO |
 | https://usersearch.com/ | Username, email and phone searches with premium OSINT data from multiple providers in one platform. Limited username checks need no account; full access requires an account and premium data is paid. | YES |
 | https://public.openmeasures.io | Allows you to search for trends across different platforms. | NO |
+| https://isdownnow.com/ | Check if a website is down for everyone or just you — live internet outage map and real-time service status across 3,300+ popular online platforms. | NO |
 | https://app.shadowmap.org/ | Allows you to view and simulate shadows created by buildings anywhere in the world. (Location of photos and videos) | NO |
 | https://ctfsearch.hackmap.win/ | Find and explore CTF solutions and writeups | NO |
 | https://search.libraryofleaks.org/ | Search documents, companies and people | NO |
