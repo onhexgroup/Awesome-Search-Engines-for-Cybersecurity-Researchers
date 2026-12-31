@@ -84,6 +84,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://tgscope.io/ | Telegram Search Engine | NO  |
 | https://telemoon.app/ | Telegram Search Engine | NO  |
 | https://scrapingrabbit.com/free-tools/telegram-channel-viewer | Public Telegram channel lookup without an account or the app: subscriber count, description and newest posts with views and links, CSV export. Free, no sign-up | YES |
+| https://qusou.app/en/ | Multilingual public Telegram channel, group, and post search engine (13 languages) with SimHash spam deduplication and public crypto scam-risk lookup. Free, no login; remote MCP API available | YES |
 | https://findadiscord.com/ | Discord Search Engine | NO  |
 | https://discordservers.com/ | Discord Search Engine | YES |
 | https://osintframework.com/ | OSINT Every Things | NO  |
