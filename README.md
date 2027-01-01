@@ -84,6 +84,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://tgscope.io/ | Telegram Search Engine | NO  |
 | https://telemoon.app/ | Telegram Search Engine | NO  |
 | https://scrapingrabbit.com/free-tools/telegram-channel-viewer | Public Telegram channel lookup without an account or the app: subscriber count, description and newest posts with views and links, CSV export. Free, no sign-up | YES |
+| https://qusou.app/en/ | Multilingual public Telegram channel, group, and post search engine (13 languages) with SimHash spam deduplication and public crypto scam-risk lookup. Free, no login; remote MCP API available | YES |
 | https://findadiscord.com/ | Discord Search Engine | NO  |
 | https://discordservers.com/ | Discord Search Engine | YES |
 | https://osintframework.com/ | OSINT Every Things | NO  |
@@ -134,3 +135,7 @@ Awesome list of Search Engines for Cybersecurity Researchers
 | https://domainkits.com/ | Search newly registered domains by keyword or TLD, or browse them all, with filters for date, length, nameserver, MX and more: 60 days of data across major TLDs, updated every 15 minutes. Reverse nameserver (NS) lookup, updated daily, and subdomain finder. Also WHOIS, DNS, expired domains and typosquats. | YES |
 | https://firmware-index.zerolog.ch/ | Search server, storage, network and UPS hardware by model or component to see firmware releases, vendor advisories, CVEs and CISA KEV status, with links to the original sources; free JSON API and MCP server, no account needed. | YES |
 | https://arcmira.com/ | Search spoken transcripts across YouTube channels and podcasts for exact quotes, entities, speaker labels, and timestamped video clips, with mention monitoring, REST API, and hosted MCP server (600 free credits/mo). | YES |
+| https://tiktokvdl.com/ | Free browser-based utility to archive publicly accessible TikTok videos (watermark-free MP4), audio (MP3), and `/photo/` carousel slideshows from standard or short TikTok URLs without login; 6-language interface (EN, AR, ES, FR, PT, JA), ad-supported. | NO |
+| https://groundsocial.dev/ | Search and lookup API for public social media: profiles, posts, comments and keyword search on Reddit, X, TikTok, Instagram, YouTube, Telegram, Bluesky and 75+ more platforms as JSON, for scripted social-media OSINT; also a remote MCP server. 100 free credits, then paid per call. | YES |
+| https://titanward.eu/free-assessment | Free 60-second zero-secret external website security check (TLS chains, 2027 P-256 distrust cliffs, hybrid post-quantum TLS, DMARC/SPF, security headers, and CT shadow subdomains); also exposes 10 stateless read-only MCP and A2A v1.0 security tools with no API key. | NO |
+| https://pqc.r7ai.xyz/ | Live Post-Quantum TLS 1.3 (5-group ML-KEM / RFC 10024 and CNSA 2.0 `0x11ed`) and SSH `:22` KEXINIT wire prober with a searchable Top-50 website & 40-API census (90+ `/site/<host>` reports), leaf cert expiry and protocol-inversion detection; free keyless JSON API, MIT CLI (`R7lab/pqc-radar`), and remote MCP server (`/api/mcp`), no account needed. | YES |
